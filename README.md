@@ -75,6 +75,12 @@ Una sola ventana: NoxCut se abre con todos tus proyectos, cada uno con un fotogr
 
 Imágenes y GIF arrastrados desde el Explorador o el Finder a cualquier parte de la ventana. Con cientos, el buscador los encuentra mientras escribes; luego, al vídeo.
 
+### [Normalizar audio: antes y después](https://noxcut.es/#video-normalizar) (0:32)
+
+[![Normalizar audio: antes y después](videos/normalizar.jpg)](https://noxcut.es/#video-normalizar)
+
+Un clip de prueba con unas frases flojas y otras fuertes. Primero suena tal cual; luego, con un clic en «Normalizar audio», al volumen de TikTok, Reels y Shorts (-14 LUFS), sin saturar.
+
 ### [La guía: cada parte, explicada en su sitio](https://noxcut.es/#video-guia) (0:27)
 
 [![La guía: cada parte, explicada en su sitio](videos/guia.jpg)](https://noxcut.es/#video-guia)
@@ -163,6 +169,12 @@ A single window: NoxCut opens with all your projects, each with a frame from its
 [![Media: drag and search](videos/en/elementos.jpg)](https://noxcut.es/en/#video-elementos)
 
 Images and GIFs dragged from File Explorer or the Finder to anywhere in the window. With hundreds, the search box finds them as you type; then, into the video.
+
+### [Normalise audio: before and after](https://noxcut.es/en/#video-normalizar) (0:32)
+
+[![Normalise audio: before and after](videos/en/normalizar.jpg)](https://noxcut.es/en/#video-normalizar)
+
+A test clip with some quiet lines and some loud ones. First you hear it as it is; then, with one click on “Normalise audio”, at the volume of TikTok, Reels and Shorts (-14 LUFS), without clipping.
 
 ### [The guide: every part, explained in place](https://noxcut.es/en/#video-guia) (0:26)
 

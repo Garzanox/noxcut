@@ -61,6 +61,12 @@ Una sola ventana: NoxCut se abre con todos tus proyectos, cada uno con un fotogr
 
 Imágenes y GIF arrastrados desde el Explorador o el Finder a cualquier parte de la ventana. Con cientos, el buscador los encuentra mientras escribes; luego, al vídeo.
 
+### [Normalizar audio: antes y después](https://noxcut.es/#video-normalizar) (0:32)
+
+[![Normalizar audio: antes y después](normalizar.jpg)](https://noxcut.es/#video-normalizar)
+
+Un clip de prueba con unas frases flojas y otras fuertes. Primero suena tal cual; luego, con un clic en «Normalizar audio», al volumen de TikTok, Reels y Shorts (-14 LUFS), sin saturar.
+
 ### [La guía: cada parte, explicada en su sitio](https://noxcut.es/#video-guia) (0:27)
 
 [![La guía: cada parte, explicada en su sitio](guia.jpg)](https://noxcut.es/#video-guia)

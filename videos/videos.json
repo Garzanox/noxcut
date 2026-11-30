@@ -70,6 +70,13 @@
   "segundos": 17
  },
  {
+  "video": "normalizar.mp4",
+  "portada": "normalizar.jpg",
+  "titulo": "Normalizar audio: antes y después",
+  "texto": "Un clip de prueba con unas frases flojas y otras fuertes. Primero suena tal cual; luego, con un clic en «Normalizar audio», al volumen de TikTok, Reels y Shorts (-14 LUFS), sin saturar.",
+  "segundos": 32
+ },
+ {
   "video": "guia.mp4",
   "portada": "guia.jpg",
   "titulo": "La guía: cada parte, explicada en su sitio",

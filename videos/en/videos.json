@@ -70,6 +70,13 @@
   "segundos": 17
  },
  {
+  "video": "normalizar.mp4",
+  "portada": "normalizar.jpg",
+  "titulo": "Normalise audio: before and after",
+  "texto": "A test clip with some quiet lines and some loud ones. First you hear it as it is; then, with one click on “Normalise audio”, at the volume of TikTok, Reels and Shorts (-14 LUFS), without clipping.",
+  "segundos": 32
+ },
+ {
   "video": "guia.mp4",
   "portada": "guia.jpg",
   "titulo": "The guide: every part, explained in place",
