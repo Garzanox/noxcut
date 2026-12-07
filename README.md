@@ -63,6 +63,12 @@ Un directo de 2 h 40 min: NoxCut encuentra las 11 partidas y pasa cada una a su 
 
 Sin escribir nada: NoxCut reconoce al jugador por sus propias muertes, cuenta las kills de cada ronda y se queda con las que elijas (dobles, triples, ace…). Antes de cambiar nada, dice lo que va a hacer.
 
+### [Kills en directos en vertical](https://noxcut.es/#video-verticales) (0:39)
+
+[![Kills en directos en vertical](videos/verticales.jpg)](https://noxcut.es/#video-verticales)
+
+En un directo pasado a vertical, NoxCut pregunta una sola vez dónde está el juego (con el recuadro ya colocado) y busca ahí tus kills.
+
 ### [Tus proyectos al abrir](https://noxcut.es/#video-proyectos) (0:22)
 
 [![Tus proyectos al abrir](videos/proyectos.jpg)](https://noxcut.es/#video-proyectos)
@@ -157,6 +163,12 @@ A 2 h 40 min stream: NoxCut finds the 11 matches and puts each one in its own ta
 [![Collecting your kills](videos/en/kills.jpg)](https://noxcut.es/en/#video-kills)
 
 Without typing anything: NoxCut recognises the player from their own deaths, counts the kills in each round and keeps the ones you choose (doubles, triples, aces…). Before changing anything, it says what it's going to do.
+
+### [Kills in vertical streams](https://noxcut.es/en/#video-verticales) (0:39)
+
+[![Kills in vertical streams](videos/en/verticales.jpg)](https://noxcut.es/en/#video-verticales)
+
+In a stream turned vertical, NoxCut asks just once where the game is (with the box already in place) and looks for your kills there.
 
 ### [Your projects when it opens](https://noxcut.es/en/#video-proyectos) (0:22)
 

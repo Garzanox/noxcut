@@ -56,6 +56,13 @@
   "segundos": 41
  },
  {
+  "video": "verticales.mp4",
+  "portada": "verticales.jpg",
+  "titulo": "Kills en directos en vertical",
+  "texto": "En un directo pasado a vertical, NoxCut pregunta una sola vez dónde está el juego (con el recuadro ya colocado) y busca ahí tus kills.",
+  "segundos": 39
+ },
+ {
   "video": "proyectos.mp4",
   "portada": "proyectos.jpg",
   "titulo": "Tus proyectos al abrir",

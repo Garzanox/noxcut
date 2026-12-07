@@ -56,6 +56,13 @@
   "segundos": 41
  },
  {
+  "video": "verticales.mp4",
+  "portada": "verticales.jpg",
+  "titulo": "Kills in vertical streams",
+  "texto": "In a stream turned vertical, NoxCut asks just once where the game is (with the box already in place) and looks for your kills there.",
+  "segundos": 39
+ },
+ {
   "video": "proyectos.mp4",
   "portada": "proyectos.jpg",
   "titulo": "Your projects when it opens",

@@ -49,6 +49,12 @@ Un directo de 2 h 40 min: NoxCut encuentra las 11 partidas y pasa cada una a su 
 
 Sin escribir nada: NoxCut reconoce al jugador por sus propias muertes, cuenta las kills de cada ronda y se queda con las que elijas (dobles, triples, ace…). Antes de cambiar nada, dice lo que va a hacer.
 
+### [Kills en directos en vertical](https://noxcut.es/#video-verticales) (0:39)
+
+[![Kills en directos en vertical](verticales.jpg)](https://noxcut.es/#video-verticales)
+
+En un directo pasado a vertical, NoxCut pregunta una sola vez dónde está el juego (con el recuadro ya colocado) y busca ahí tus kills.
+
 ### [Tus proyectos al abrir](https://noxcut.es/#video-proyectos) (0:22)
 
 [![Tus proyectos al abrir](proyectos.jpg)](https://noxcut.es/#video-proyectos)
