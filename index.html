@@ -245,6 +245,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--a
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .9rem; }
 footer .wrap { display: flex; gap: 8px 22px; flex-wrap: wrap; }
 footer a { color: var(--muted); }
+footer .marcas { display: block; margin-top: 10px; font-size: .8rem; }
 
 @media (max-width: 900px) {
   .top nav { display: none; }
@@ -342,7 +343,7 @@ footer a { color: var(--muted); }
   </form>
 </div></section>
 </main>
-<footer><div class="wrap"><span>NoxCut™ · © 2026 Garzanox</span><span>Obra registrada · <a href="presentacion/">Presentación del proyecto</a> · <a href="aviso-legal/">Aviso legal</a> · <a href="privacidad/">Política de privacidad</a> · Publica en YouTube con los YouTube API Services · <a href="condiciones/">Condiciones de uso</a> · <a href="cookies/">Cookies</a> · <a href="reembolsos/">Reembolsos</a> · Actualizado el 09/12/2026</span></div></footer>
+<footer><div class="wrap"><span>NoxCut™ · © 2026 Garzanox</span><span>Obra registrada · <a href="presentacion/">Presentación del proyecto</a> · <a href="aviso-legal/">Aviso legal</a> · <a href="privacidad/">Política de privacidad</a> · Publica en YouTube con los YouTube API Services · <a href="condiciones/">Condiciones de uso</a> · <a href="cookies/">Cookies</a> · <a href="reembolsos/">Reembolsos</a> · Actualizado el 09/12/2026</span></div><p class="wrap marcas">NoxCut se ha creado según la política «Legal Jibber Jabber» de Riot Games usando recursos propiedad de Riot Games. Riot Games no respalda ni patrocina este proyecto.</p></footer>
 <script>const TEXTOS = {"falta": "Rellena dónde contestarte y el mensaje.", "casillas": "Para enviar, marca las dos casillas.", "enviando": "Enviando…", "ok": "¡Recibido! Te contestaremos lo antes posible.", "error": "No se ha podido enviar. Prueba otra vez en un rato."};
 // Los enlaces de antes a una diapositiva (…/#diapositiva-3) siguen yendo a la presentación.
 if (/^#(diapositiva|slide)-\d+$/.test(location.hash)) location.replace("presentacion/" + location.hash);

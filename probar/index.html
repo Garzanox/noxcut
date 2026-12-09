@@ -243,6 +243,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--a
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .9rem; }
 footer .wrap { display: flex; gap: 8px 22px; flex-wrap: wrap; }
 footer a { color: var(--muted); }
+footer .marcas { display: block; margin-top: 10px; font-size: .8rem; }
 
 @media (max-width: 900px) {
   .top nav { display: none; }
@@ -306,7 +307,7 @@ footer a { color: var(--muted); }
   <p>Pégala en la ventana «Activar NoxCut» y pulsa «Activar». Solo vale para este ordenador. Esta página no la guarda: si la pierdes, vuelve a pedirla desde este mismo ordenador.</p>
 </section>
 </main>
-<footer><div class="wrap"><span>NoxCut™ · © 2026 Garzanox</span><span><a href="../aviso-legal/">Aviso legal</a> · <a href="../privacidad/">Privacidad</a> · <a href="../condiciones/">Condiciones</a> · <a href="../cookies/">Cookies</a> · <a href="../reembolsos/">Reembolsos</a></span></div></footer>
+<footer><div class="wrap"><span>NoxCut™ · © 2026 Garzanox</span><span><a href="../aviso-legal/">Aviso legal</a> · <a href="../privacidad/">Privacidad</a> · <a href="../condiciones/">Condiciones</a> · <a href="../cookies/">Cookies</a> · <a href="../reembolsos/">Reembolsos</a></span></div><p class="wrap marcas">NoxCut se ha creado según la política «Legal Jibber Jabber» de Riot Games usando recursos propiedad de Riot Games. Riot Games no respalda ni patrocina este proyecto.</p></footer>
 <script id="ts-js" src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 <script>const TEXTOS = {"numero": "Licencia nº {n}", "copiada": "Clave copiada.", "no_copia": "No se ha podido copiar: selecciónala y cópiala a mano.", "falta": "Escribe el código de tu ordenador (NXC-XXXX-XXXX-XXXX).", "casillas": "Para pedirla, marca las dos casillas.", "robot": "Espera a que termine la comprobación de seguridad y vuelve a pulsar «Pedir licencia».", "enviando": "Pidiendo la licencia…", "error": "No se ha podido pedir la licencia; prueba otra vez en un rato.", "errores": {"codigo": "El código del ordenador tiene que ser como NXC-XXXX-XXXX-XXXX.", "casillas": "Marca las dos casillas (si no las ves, recarga la página).", "turnstile": "No se ha podido comprobar que no eres un robot; recarga la página y prueba otra vez.", "limite_ip": "Desde esta conexión ya se han pedido varias licencias hoy; prueba mañana.", "tope": "Hoy ya se han dado todas las licencias del día; prueba mañana.", "retirada": "La licencia de este ordenador está retirada. Habla con Garzanox.", "no_disponible": "Ahora mismo no se pueden dar licencias; prueba más tarde.", "peticion": "No se ha podido pedir la licencia; recarga la página y prueba otra vez."}};
 const form = document.getElementById("probar");

@@ -243,6 +243,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--a
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .9rem; }
 footer .wrap { display: flex; gap: 8px 22px; flex-wrap: wrap; }
 footer a { color: var(--muted); }
+footer .marcas { display: block; margin-top: 10px; font-size: .8rem; }
 
 @media (max-width: 900px) {
   .top nav { display: none; }
@@ -306,7 +307,7 @@ footer a { color: var(--muted); }
   <p>Paste it into the “Activate NoxCut” window and press “Activate”. It only works on this computer. This page doesn't keep it: if you lose it, request it again from this same computer.</p>
 </section>
 </main>
-<footer><div class="wrap"><span>NoxCut™ · © 2026 Garzanox</span><span><a href="../legal-notice/">Legal notice</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../cookies/">Cookies</a> · <a href="../refunds/">Refunds</a></span></div></footer>
+<footer><div class="wrap"><span>NoxCut™ · © 2026 Garzanox</span><span><a href="../legal-notice/">Legal notice</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../cookies/">Cookies</a> · <a href="../refunds/">Refunds</a></span></div><p class="wrap marcas">NoxCut was created under Riot Games&#x27; &quot;Legal Jibber Jabber&quot; policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</p></footer>
 <script id="ts-js" src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 <script>const TEXTOS = {"numero": "Licence no. {n}", "copiada": "Key copied.", "no_copia": "It couldn't be copied: select it and copy it by hand.", "falta": "Type your computer's code (NXC-XXXX-XXXX-XXXX).", "casillas": "To request it, tick both boxes.", "robot": "Wait for the security check to finish and press “Request licence” again.", "enviando": "Requesting the licence…", "error": "The licence couldn't be requested; try again in a while.", "errores": {"codigo": "The computer's code has to look like NXC-XXXX-XXXX-XXXX.", "casillas": "Tick both boxes (if you can't see them, reload the page).", "turnstile": "We couldn't check that you're not a robot; reload the page and try again.", "limite_ip": "Several licences have already been requested from this connection today; try again tomorrow.", "tope": "All of today's licences have already been given out; try again tomorrow.", "retirada": "This computer's licence has been withdrawn. Talk to Garzanox.", "no_disponible": "Licences can't be given right now; try again later.", "peticion": "The licence couldn't be requested; reload the page and try again."}};
 const form = document.getElementById("probar");
